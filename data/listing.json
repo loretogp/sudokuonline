@@ -1,6 +1,36 @@
 {
   "puzzles": [
     {
+      "date": "2026-12-04",
+      "difficulty": "dificil",
+      "difficulty_label": "Difícil",
+      "difficulty_order": 2,
+      "clues": 26,
+      "title": "Sudoku Difícil — 4 de diciembre de 2026",
+      "page": "sudokus/2026-12-04-dificil.html",
+      "data_file": "data/202612/daily-puzzle-20261204-dificil.json"
+    },
+    {
+      "date": "2026-12-04",
+      "difficulty": "medio",
+      "difficulty_label": "Medio",
+      "difficulty_order": 1,
+      "clues": 32,
+      "title": "Sudoku Medio — 4 de diciembre de 2026",
+      "page": "sudokus/2026-12-04-medio.html",
+      "data_file": "data/202612/daily-puzzle-20261204-medio.json"
+    },
+    {
+      "date": "2026-12-04",
+      "difficulty": "facil",
+      "difficulty_label": "Fácil",
+      "difficulty_order": 0,
+      "clues": 42,
+      "title": "Sudoku Fácil — 4 de diciembre de 2026",
+      "page": "sudokus/2026-12-04-facil.html",
+      "data_file": "data/202612/daily-puzzle-20261204-facil.json"
+    },
+    {
       "date": "2026-12-03",
       "difficulty": "dificil",
       "difficulty_label": "Difícil",
